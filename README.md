@@ -6,3 +6,5 @@ Plans:
 * Custom kernel
 * Custom desktop environment (Fluid)
 * Custom sysapps
+* Quick to compile
+* Entirely rust and shell script
